@@ -27,7 +27,7 @@ description: teeth の画面の見た目の決まり(色・文字・角丸・面
 
 ### 歯みがき中のイラスト
 
-今磨いている歯は `toothBrushing`、それ以外の歯は `toothIdle`、口の中央の光は `mouthGlow`。
+歯と歯ブラシの絵は Rive(`teeth/toothbrush.riv`)の中にあり、色もそこで持つ。Swift 側に色の名前はない。
 
 ### 色を足すとき
 

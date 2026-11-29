@@ -26,8 +26,10 @@ struct ContentView: View {
 
                 Button { showSheet = true } label: {
                     Illustration(size: 160)
+                        .contentShape(.rect)
                 }
                 .buttonStyle(.plain)
+                .accessibilityLabel("歯みがきのコースを選ぶ")
                 .padding(.vertical, 40)
 
                 Text("タップしてみがこう")

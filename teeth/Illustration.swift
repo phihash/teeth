@@ -1,14 +1,19 @@
+import RiveRuntime
 import SwiftUI
 
 struct Illustration: View {
     let size: CGFloat
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
-        Text("🦷")
-            .font(.emoji(size))
-            .overlay(alignment: .topTrailing) {
-                Text("🌿").font(.emoji(size * 0.45)).offset(x: size * 0.25, y: -size * 0.15)
-            }
-            .frame(width: size * 1.6, height: size * 1.6)
+        AsyncRiveUIViewRepresentable {
+            let worker = try await Worker()
+            let file = try await File(source: .local("mint", .main), worker: worker)
+            return try await Rive(file: file)
+        }
+        .paused(reduceMotion)
+        .frame(width: size * 1.6, height: size * 1.6)
+        .allowsHitTesting(false)
+        .accessibilityHidden(true)
     }
 }
