@@ -5,9 +5,9 @@ import SwiftUI
     var body: some Scene {
         WindowGroup {
             ContentView()
-                // フォントを指定していない文字(既定の本文、DatePicker の項目名など)も丸ゴにそろえる
+                // フォントを指定していない文字(既定の本文、入力欄など)も丸ゴにそろえる
                 .font(.bodyText)
         }
-        .modelContainer(for: BrushRecord.self)
+        .modelContainer(for: [Book.self, Note.self])
     }
 }

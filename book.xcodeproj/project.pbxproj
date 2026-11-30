@@ -7,17 +7,16 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		000000000000000160000000 /* RiveRuntime in Frameworks */ = {isa = PBXBuildFile; productRef = 000000000000000180000000 /* RiveRuntime */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		000000000000000000000120 /* teeth.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = teeth.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000120 /* book.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = book.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		000000000000000000000010 /* teeth */ = {
+		000000000000000000000010 /* book */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = teeth;
+			path = book;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -26,7 +25,6 @@
 		000000000000000130000000 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
-				000000000000000160000000 /* RiveRuntime in Frameworks */,
 			);
 		};
 /* End PBXFrameworksBuildPhase section */
@@ -35,7 +33,7 @@
 		000000000000000000000001 = {
 			isa = PBXGroup;
 			children = (
-				000000000000000000000010 /* teeth */,
+				000000000000000000000010 /* book */,
 				000000000000000000000020 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,7 +41,7 @@
 		000000000000000000000020 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				000000000000000000000120 /* teeth.app */,
+				000000000000000000000120 /* book.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -51,9 +49,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		000000000000000100000000 /* teeth */ = {
+		000000000000000100000000 /* book */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 000000000000000110000000 /* Build configuration list for PBXNativeTarget "teeth" */;
+			buildConfigurationList = 000000000000000110000000 /* Build configuration list for PBXNativeTarget "book" */;
 			buildPhases = (
 				000000000000000150000000 /* SwiftLint */,
 				000000000000000120000000 /* Sources */,
@@ -63,14 +61,13 @@
 			buildRules = (
 			);
 			fileSystemSynchronizedGroups = (
-				000000000000000000000010 /* teeth */,
+				000000000000000000000010 /* book */,
 			);
-			name = teeth;
+			name = book;
 			packageProductDependencies = (
-				000000000000000180000000 /* RiveRuntime */,
 			);
 			productName = MyApp;
-			productReference = 000000000000000000000120 /* teeth.app */;
+			productReference = 000000000000000000000120 /* book.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -88,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 000000000000000010000000 /* Build configuration list for PBXProject "teeth" */;
+			buildConfigurationList = 000000000000000010000000 /* Build configuration list for PBXProject "book" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -98,14 +95,13 @@
 			mainGroup = 000000000000000000000001;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				000000000000000170000000 /* XCRemoteSwiftPackageReference "rive-ios" */,
 			);
 			preferredProjectObjectVersion = 90;
 			productRefGroup = 000000000000000000000020 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				000000000000000100000000 /* teeth */,
+				000000000000000100000000 /* book */,
 			);
 		};
 /* End PBXProject section */
@@ -146,7 +142,7 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		000000000000000011000000 /* Debug configuration for PBXProject "teeth" */ = {
+		000000000000000011000000 /* Debug configuration for PBXProject "book" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -216,7 +212,7 @@
 			};
 			name = Debug;
 		};
-		000000000000000012000000 /* Release configuration for PBXProject "teeth" */ = {
+		000000000000000012000000 /* Release configuration for PBXProject "book" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -278,7 +274,7 @@
 			};
 			name = Release;
 		};
-		000000000000000111000000 /* Debug configuration for PBXNativeTarget "teeth" */ = {
+		000000000000000111000000 /* Debug configuration for PBXNativeTarget "book" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
@@ -318,7 +314,7 @@
 			};
 			name = Debug;
 		};
-		000000000000000112000000 /* Release configuration for PBXNativeTarget "teeth" */ = {
+		000000000000000112000000 /* Release configuration for PBXNativeTarget "book" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
@@ -361,42 +357,24 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		000000000000000010000000 /* Build configuration list for PBXProject "teeth" */ = {
+		000000000000000010000000 /* Build configuration list for PBXProject "book" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				000000000000000011000000 /* Debug configuration for PBXProject "teeth" */,
-				000000000000000012000000 /* Release configuration for PBXProject "teeth" */,
+				000000000000000011000000 /* Debug configuration for PBXProject "book" */,
+				000000000000000012000000 /* Release configuration for PBXProject "book" */,
 			);
 			defaultConfigurationName = Release;
 		};
-		000000000000000110000000 /* Build configuration list for PBXNativeTarget "teeth" */ = {
+		000000000000000110000000 /* Build configuration list for PBXNativeTarget "book" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				000000000000000111000000 /* Debug configuration for PBXNativeTarget "teeth" */,
-				000000000000000112000000 /* Release configuration for PBXNativeTarget "teeth" */,
+				000000000000000111000000 /* Debug configuration for PBXNativeTarget "book" */,
+				000000000000000112000000 /* Release configuration for PBXNativeTarget "book" */,
 			);
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCRemoteSwiftPackageReference section */
-		000000000000000170000000 /* XCRemoteSwiftPackageReference "rive-ios" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/rive-app/rive-ios";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 6.30.1;
-			};
-		};
-/* End XCRemoteSwiftPackageReference section */
-
-/* Begin XCSwiftPackageProductDependency section */
-		000000000000000180000000 /* RiveRuntime */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 000000000000000170000000 /* XCRemoteSwiftPackageReference "rive-ios" */;
-			productName = RiveRuntime;
-		};
-/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 000000000000000000000000 /* Project object */;
 }

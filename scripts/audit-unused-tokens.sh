@@ -5,7 +5,7 @@
 cd "$(dirname "$0")/.." || exit 1
 
 # コメントを除いたコードだけを数える(コメントに名前が出てくるだけでは、使われていることにしない)
-code=$(find teeth -name '*.swift' -exec sed -e 's://.*$::' {} +)
+code=$(find book -name '*.swift' -exec sed -e 's://.*$::' {} +)
 
 unused=0
 check() {
@@ -18,11 +18,11 @@ check() {
 }
 
 # private の定義はファイルの中だけで使う部品なので数えない
-for name in $(grep -hE '^\s*static (let|func) ' teeth/DesignSystem/Colors.swift teeth/DesignSystem/Typography.swift | grep -oE 'static (let|func) [A-Za-z]+' | awk '{print $3}'); do
+for name in $(grep -hE '^\s*static (let|func) ' book/DesignSystem/Colors.swift book/DesignSystem/Typography.swift | grep -oE 'static (let|func) [A-Za-z]+' | awk '{print $3}'); do
   check "$name" "\.$name\b"
 done
 # 角丸は s・m など短い名前なので、Radius. を付けた形だけを数える
-for name in $(grep -hoE 'static let [A-Za-z]+' teeth/DesignSystem/Radius.swift | awk '{print $3}'); do
+for name in $(grep -hoE 'static let [A-Za-z]+' book/DesignSystem/Radius.swift | awk '{print $3}'); do
   check "$name" "Radius\.$name\b"
 done
 

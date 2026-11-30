@@ -18,6 +18,6 @@ hash=$(grep -oE '^\[[^]]+ [0-9a-f]{7,40}\]' <<<"$stdout" | head -1 | grep -oE '[
 
 # フック経由だと GIT_DIR が渡ることがあり、cwd より優先される。外さないと別のリポジトリを見る
 files=$(env -u GIT_DIR -u GIT_WORK_TREE git -C "${CLAUDE_PROJECT_DIR:-.}" show --name-only --format= "$hash" 2>/dev/null) || exit 0
-grep -qE '^teeth/.+\.swift$' <<<"$files" || exit 0
+grep -qE '^book/.+\.swift$' <<<"$files" || exit 0
 
 jq -n '{hookSpecificOutput: {hookEventName: "PostToolUse", additionalContext: "このコミットは画面のコード(Swift)を含んでいます。.claude/skills/design-system/SKILL.md を読み、この差分が決まり(背景色・文字の色と大きさ・角丸・画面の作り)を破っていないかを確かめてください。破っている箇所があれば決まりの文を引用して報告し、次のコミットで直してください。なければ「なし」と報告してください。"}}'

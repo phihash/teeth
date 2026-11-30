@@ -1,7 +1,7 @@
 import SwiftUI
 
 extension View {
-    /// push 先の画面共通: 背景色・手書き風タイトル・タイトルなしの戻るボタン
+    /// 画面共通: 背景色・丸ゴのタイトル・タイトルなしの戻るボタン
     func screen(_ title: String, background: Color) -> some View {
         frame(maxWidth: .infinity, maxHeight: .infinity)
             .background(background)
